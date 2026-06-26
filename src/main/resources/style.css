@@ -1,0 +1,79 @@
+.root {
+    -fx-font-family: Arial;
+    -fx-background-color: white;
+}
+
+.menu-bar {
+    -fx-background-color: #965713;
+    -fx-padding: 2 0 2 0;
+}
+
+.menu-bar .label {
+    -fx-text-fill: #333333;
+    -fx-font-size: 12px;
+}
+
+.left-panel {
+    -fx-background-color: #b58b3e;
+}
+
+.right-panel {
+    -fx-background-color: #8ee51f;
+}
+
+.bottom-bar {
+    -fx-background-color: #a9a9a9;
+}
+
+.profile-icon {
+    -fx-font-size: 65px;
+    -fx-text-fill: #555555;
+    -fx-background-color: white;
+    -fx-alignment: center;
+}
+
+.text-field {
+    -fx-pref-height: 26px;
+    -fx-background-radius: 3px;
+    -fx-border-radius: 3px;
+    -fx-border-color: lightgray;
+    -fx-font-size: 13px;
+}
+
+.side-button {
+    -fx-background-color: #b58b3e;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-background-radius: 9px;
+    -fx-pref-height: 44px;
+}
+
+.side-button:hover {
+    -fx-background-color: #c99c48;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-view .column-header {
+    -fx-background-color: #a6a6a6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #a6a6a6;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #b58b3e;
+}
